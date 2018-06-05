@@ -23,7 +23,6 @@ interface SearchInterface{
 +String get_search_results_for_percolator()
 +String get_search_results_for_assign_confidence()
 }
-
 SearchInterface <|--  "implements" TideSearch 
 SearchInterface <|-- MSGFPlusSearch : implements
 @enduml
