@@ -4,30 +4,31 @@ Here's the class diagram for now:
 
 The PlantUML for this is:
 
-> @startuml
-class AbstractEngineProject{
+>@startuml
+class AbstractEngine{
   {abstract} +Table rows list_search(String mgf_name = None, String index_name = None)
   {abstract} +void run_search(String mgf_name, String index_name, Object search_runner, String search_name, dict options)
   {abstract} +list of dict list_indices()
   {abstract} +void create_index(String set_type, String set_name, Object index_runner, String index_name)
 }
-class TideEngineProject{
+class TideEngine{
   +Table rows list_search(String mgf_name = None, String index_name = None)
   +void run_search(String mgf_name, String index_name, Object search_runner, String search_name, dict options)
   +list of dict list_indices()
   +void create_index(String set_type, String set_name, Object index_runner, String index_name)
 }
-class MSGFPlusEngineProject{
+class MSGFPlusEngine{
   +Table rows list_search(String mgf_name = None, String index_name = None)
   +void run_search(String mgf_name, String index_name, Object search_runner, String search_name, dict options)
   +list of dict list_indices()
   +void create_index(String set_type, String set_name, Object index_runner, String index_name)
 }
-BaseProject <|-- AbstractEngineProject 
-AbstractEngineProject <|-- TideEngineProject 
-AbstractEngineProject <|-- MSGFPlusEngineProject 
-BaseProject <|-- PostProcessingProject
+Base <|-- AbstractEngine 
+AbstractEngine <|-- TideEngine
+AbstractEngine <|-- MSGFPlusEngine 
+Base <|-- PostProcessing
 @enduml
+
 
 Additionally, it would be a good idea to have a uniform interface that Post Processing utilities could use to get input suitable for Percolator or Assign-Confidence. That is: the user would pass the search name, and a parameter indicating if the search was a tide search, or an MS-GF+ search. Here is a class diagram:
 
