@@ -4,9 +4,9 @@ Here's the class diagram for now:
 
 The PlantUML for this is:
 
-`@startuml
+> @startuml
 BaseProject <|-- AbstractSearchProject
 AbstractSearchProject <|-- TideSearchProject
 AbstractSearchProject <|-- MSGFPlusSearchProject
 BaseProject <|-- PostProcessingProject
-@enduml`
+@enduml
