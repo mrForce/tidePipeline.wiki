@@ -27,14 +27,18 @@ The following utilities should also be in this category, but have not been creat
 
 Each of these utilities relies on functions found in tPipeProject.py. We should have a file called PipelineBase.py that these functions can be moved to. Any function that does not depend on the search engine being used should be moved to this file (and create a class called PipelineBase). 
 
-The second category of utilities interface directly with the search engine. Call these "engine utilities" Each should have an argument specifying which search engine to use (tide, andromeda, msgf+ or x!tandem):
+The second category of utilities interface directly with the search engine. Call these "engine utilities". We want the 
 
-* CreateIndex
-* RunSearch
-* ListIndices (currently called "ListTideIndex")
-* ListSearches (currently called "ListTideSearch")
+* CreateTideIndex
+* RunTideSearch
+* ListTideIndex 
+* ListTideSearch 
+* CreateMSGFPlusIndex
+* RunMSGFPlusSearch
+* ListMSGFPlusIndex
+* ListMSGFPlusSearch
 
-The functions in tPipeProject.py that these utilities rely on should be moved to SearchEngine.py. 
+I am creating a wiki page called "Backend Architecture" to document how this should be organized. 
 
 
 The third category of utilities are those used for post-processing. 
@@ -47,9 +51,8 @@ Note that FilterQValue has not been created yet, as of June 5th, 2018. FilterQVa
 
 So, here is the to-do:
 
-1. Seperate the functions in tPipeProject.py into PipelineBase.py, SearchEngine.py and PostProcessing.py (this includes modifying the utilities that rely on these functions to use them in their new file/class).
-2. Write about any architectural changes done in step 1 in the wiki. 
-3. Create missing utilities: ListNetMHCRuns, ListTargetSets, ExportPeptides, FilterQValue, and remove FilterAssignConfidence, SaveAssignConfidencePeptides and SavePercolatorPeptides.
-4. Rename all utilities
-5. Figure out how to link FilteredSearchResult with whatever assigned it the q-values (percolator, assign-confidence, or MS-GF+)
-6. Modify the pipeline to work with MS-GF+.
+1. Seperate the functions in tPipeProject.py into PipelineBase.py, Tide.py, MSGFPlus.py and PostProcessing.py (this includes modifying the utilities that rely on these functions to use them in their new file/class).
+2. Create missing utilities: ListNetMHCRuns, ListTargetSets, ExportPeptides, FilterQValue, and remove FilterAssignConfidence, SaveAssignConfidencePeptides and SavePercolatorPeptides.
+3. Rename all utilities
+4. Figure out how to link FilteredSearchResult with whatever assigned it the q-values (percolator, assign-confidence, or MS-GF+)
+5. Modify the pipeline to work with MS-GF+.
