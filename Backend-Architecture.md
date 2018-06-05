@@ -10,3 +10,7 @@ AbstractSearchProject <|-- TideSearchProject
 AbstractSearchProject <|-- MSGFPlusSearchProject
 BaseProject <|-- PostProcessingProject
 @enduml
+
+Additionally, it would be a good idea to have a uniform interface that Post Processing utilities could use to get input suitable for Percolator or Assign-Confidence. That is: the user would pass the search name, and a parameter indicating if the search was a tide search, or an MS-GF+ search. Here is a class diagram:
+
+![class diagram](https://github.com/mrForce/tidePipeline/raw/msgf_plus/SearchInterfaceClassDiagram.png)
