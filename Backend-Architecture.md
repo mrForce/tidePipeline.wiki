@@ -5,9 +5,27 @@ Here's the class diagram for now:
 The PlantUML for this is:
 
 > @startuml
-BaseProject <|-- AbstractSearchProject
-AbstractSearchProject <|-- TideSearchProject
-AbstractSearchProject <|-- MSGFPlusSearchProject
+class AbstractEngineProject{
+  {abstract} +Table rows list_search(String mgf_name = None, String index_name = None)
+  {abstract} +void run_search(String mgf_name, String index_name, Object search_runner, String search_name, dict options)
+  {abstract} +list of dict list_indices()
+  {abstract} +void create_index(String set_type, String set_name, Object index_runner, String index_name)
+}
+class TideEngineProject{
+  +Table rows list_search(String mgf_name = None, String index_name = None)
+  +void run_search(String mgf_name, String index_name, Object search_runner, String search_name, dict options)
+  +list of dict list_indices()
+  +void create_index(String set_type, String set_name, Object index_runner, String index_name)
+}
+class MSGFPlusEngineProject{
+  +Table rows list_search(String mgf_name = None, String index_name = None)
+  +void run_search(String mgf_name, String index_name, Object search_runner, String search_name, dict options)
+  +list of dict list_indices()
+  +void create_index(String set_type, String set_name, Object index_runner, String index_name)
+}
+BaseProject <|-- AbstractEngineProject 
+AbstractEngineProject <|-- TideEngineProject 
+AbstractEngineProject <|-- MSGFPlusEngineProject 
 BaseProject <|-- PostProcessingProject
 @enduml
 
