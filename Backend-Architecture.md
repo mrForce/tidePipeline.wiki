@@ -34,6 +34,7 @@ Additionally, it would be a good idea to have a uniform interface that Post Proc
 
 ![class diagram](https://github.com/mrForce/tidePipeline/raw/msgf_plus/SearchInterfaceClassDiagram.png)
 
+To be clear, **this has not been implemented yet**
 The plantuml for this is:
 
 > @startuml
