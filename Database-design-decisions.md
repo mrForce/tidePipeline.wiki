@@ -6,4 +6,4 @@ My planned hierarchy is like this:
 
 ![database](https://github.com/mrForce/tidePipeline/raw/msgf_plus/HierarchicalDatabase.png)
 
-I will add more information about the actual attributes in each class later on. 
+It isn't possible to do multiple inheritance with SQLAlchemy tables, so I compromised on MSGFPlus
