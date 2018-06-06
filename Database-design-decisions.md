@@ -5,3 +5,5 @@ I think an inheritence pattern is probably the best way to address this. The fol
 My planned hierarchy is like this:
 
 ![database](https://github.com/mrForce/tidePipeline/raw/msgf_plus/HierarchicalDatabase.png)
+
+I will add more information about the actual attributes in each class later on. 
