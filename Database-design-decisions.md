@@ -1,0 +1,1 @@
+A FilteredSearchResult should point to the assign-confidence, percolator, or MSGF+ run that it was derived from. I'm not entirely sure how to do this. I'll figure it out, and put my strategy and reasoning here before actually implementing it. 
