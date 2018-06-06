@@ -1,5 +1,7 @@
 I'd like to make my pipeline work with MS-GF+, Andromeda (from MaxQuant), and X!Tandem. 
 
+I made a branche, called msgfplus
+
 Before I start adding these search engines, I need to clean up and organize my codebase. tPipeProject.py is massive, and the utility names (all beginning with tPipe) give the impression that this pipeline is only for use with Tide. 
 
 There are three categories of utilities. The first are utilities that have no dependence on the search engine used. We'll call these "base utilities" These are:
