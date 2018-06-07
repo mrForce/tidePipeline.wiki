@@ -54,7 +54,6 @@ Note that FilterQValue has not been created yet, as of June 5th, 2018. FilterQVa
 So, here is the to-do:
 
 1. Seperate the functions in tPipeProject.py into Base.py, TideEngine.py and PostProcessing.py (this includes modifying the utilities that rely on these functions to use them in their new file/class).
-2. **todo added June 7th, 2018** See "Making Sense of Peptide Sets" wiki page 
 2. Create missing utilities: ListNetMHCRuns, ListTargetSets, ExportPeptides, FilterQValue, and remove FilterAssignConfidence, SaveAssignConfidencePeptides and SavePercolatorPeptides.
 3. Rename all utilities
 4. Figure out how to link FilteredSearchResult with whatever assigned it the q-values (percolator, assign-confidence, or MS-GF+) **done, see the wiki page on Database Design Decisions**
