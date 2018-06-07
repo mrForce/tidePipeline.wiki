@@ -22,7 +22,7 @@ There are three categories of utilities. The first are utilities that have no de
 
 The following utilities should also be in this category, but have not been created yet as of June 5th, 2018:
 
-* ListNetMHCRuns
+* ListFilteredNetMHCRuns
 * ListTargetSets
 * ExportPeptides (use this to export peptides found in FilteredSearchResult, TargetSet or PeptideList)
 
