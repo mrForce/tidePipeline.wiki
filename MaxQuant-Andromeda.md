@@ -1,0 +1,1 @@
+I'm starting to add MaxQuant functionality. I'm not sure how Q values fit into it. 
