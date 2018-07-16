@@ -1,7 +1,7 @@
 Here's a checklist of what I need to do. First, I'll just focus on Tide (then I'll add MSGF+, and possibly MaxQuant):
 
 1. Implement an MGF parser in Python, allowing me to remove identified spectra -- done
-2. Design and document a file format that specifies multistep filtering procedures -- done. The file format is just a list of 2-tuples. The first element in each tuple is the NetMHC filter threshold(a float in the range (0, 100]). The second element in each tuple is the Q-value threshold for the search engine. 
+2. Design and document a file format that specifies multistep filtering procedures -- done. The file format is just a list of 2-tuples. The first element in each tuple is the NetMHC filter threshold(a float in the range (0, 100]). The second element in each tuple is the Q-value threshold for the search engine. Actually, it would be easier to just specify this on the command line, rather than pointing to a file.
 3. Create tables in DB.py for holding the multistep procedures, and runs of the procedures.
 4. Create a script to add multistep procedures
 5. Create a script to list multistep procedures
