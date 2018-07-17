@@ -2,7 +2,7 @@ Here's a checklist of what I need to do. First, I'll just focus on Tide (then I'
 
 1. Implement an MGF parser in Python, allowing me to remove identified spectra -- done
 2. Implement the multistep_search function in TideEngine.py -- done
-3. Create utility for calling multistep search, but don't allow for search options (we'll modify it so we can use a param file)
+3. Create utility for calling multistep search, but don't allow for search options (we'll modify it later so we can use a param file) -- done
 4. Create utility for listing multistep searches
 5. Modify ExportPeptides so it can export results from multistep searches
 4. Test multistep searching
