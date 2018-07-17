@@ -5,7 +5,8 @@ Here's a checklist of what I need to do. First, I'll just focus on Tide (then I'
 3. Create utility for calling multistep search
 4. Create utility for listing multistep searches
 5. Modify ExportPeptides so it can export results from multistep searches
-6. Create a utility for importing percolator and assign-confidence param files 
-7. Modify the RunAssignConfidence utility so it can (optionally) work with param file-
-8. Modify multistep_search so it works with assign-confidence
-9. Modify the multistep search utility so it works with assign-confidence
+6. Modify tide searching so it can work with param files 
+7. Create a utility for importing percolator, assign-confidence and tide-search param files 
+8. Modify the RunAssignConfidence utility so it can (optionally) work with param files
+9. Modify multistep_search so it works with assign-confidence
+10. Modify the multistep search utility so it works with assign-confidence
