@@ -4,8 +4,8 @@ Here's a checklist of what I need to do. First, I'll just focus on Tide (then I'
 2. Implement the multistep_search function in TideEngine.py -- done
 3. Create utility for calling multistep search
 4. Create utility for listing multistep searches
-4. Test multistep searching
 5. Modify ExportPeptides so it can export results from multistep searches
+4. Test multistep searching
 6. Modify tide searching so it can work with param files 
 7. Create a utility for importing percolator, assign-confidence and tide-search param files 
 8. Modify the RunAssignConfidence utility so it can (optionally) work with param files
