@@ -9,7 +9,7 @@ Here's a checklist of what I need to do. First, I'll just focus on Tide (then I'
 5. Modify the AssignConfidenceRunner so it can work with param files -- done
 9. Modify multistep_search so it works with assign-confidence -- done
 10. Modify the multistep search utility so it works with assign-confidence -- done
-6. Modify tide searching so it can work with param files 
+6. Modify tide searching so it can work with param files -- done. Actually, now you must use a param file. 
 7. Create a utility for importing percolator, assign-confidence and tide-search param files 
 8. Modify the RunAssignConfidence utility so it can (optionally) work with param files
 As of July 18th, it seems to work with Percolator, so I'm going to run it on murphy.
