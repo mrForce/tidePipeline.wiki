@@ -21,5 +21,5 @@ Now I need to modify tools so that they work with the parameter files stored in 
 * Percolator -- done
 * Assign-confidence -- done
 * Tide Search -- done
-* Tide Index
+* Tide Index -- done
 * Maxquant
