@@ -22,4 +22,4 @@ Now I need to modify tools so that they work with the parameter files stored in 
 * Assign-confidence -- done
 * Tide Search -- done
 * Tide Index -- done
-* Maxquant
+* Maxquant -- done (already done!)
