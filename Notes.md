@@ -7,6 +7,7 @@ Do it for:
 
 * MaxQuantSearch -- code written
 * TideSearch
+* TideIndex
 * AssignConfidence
 * Percolator
 
