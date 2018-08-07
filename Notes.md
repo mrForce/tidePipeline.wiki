@@ -19,7 +19,7 @@ Let's try to use the alembic auto-upgrade tool (this will create the skeleton co
 Now I need to modify tools so that they work with the parameter files stored in the project.
 
 * Percolator -- done
-* Assign-confidence
+* Assign-confidence -- done
 * Tide Search
 * Tide Index
 * Maxquant
