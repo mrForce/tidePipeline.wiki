@@ -6,7 +6,7 @@ The parameter stuff is important, so let's take care of it now.
 Do it for:
 
 * MaxQuantSearch -- code written
-* TideSearch
+* TideSearch -- code written
 * TideIndex
 * AssignConfidence
 * Percolator
