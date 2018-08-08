@@ -1,5 +1,16 @@
 I'm just storing notes that I take as I work on the project.
 
+August 8th:
+
+I'm done with the DB upgrade script (finally!). I ran the script for doing MSGF+ Percolator on Y3 and B22 with 1% and 2% NetMHC. Here's what else I need to do:
+
+* For all tools, verify the existence of all rows specified by the user before doing anything else
+* Finish AddParamFile tool -- done. 
+* Get MSGF+ Iterative to also work with Percolator
+
+I also figured out a really cool trick that makes creating custom exceptions quicker: https://bloggingwithforce.wordpress.com/2018/08/08/rapid-exception-definitions-in-python/ 
+
+
 Aug, 7 2018:
 
 The parameter stuff is important, so let's take care of it now. 
@@ -24,10 +35,3 @@ Now I need to modify tools so that they work with the parameter files stored in 
 * Tide Index -- done
 * Maxquant -- done (already done!)
 
-August 8th:
-
-I'm done with the DB upgrade script (finally!). I ran the script for doing MSGF+ Percolator on Y3 and B22 with 1% and 2% NetMHC. Here's what else I need to do:
-
-* For all tools, verify the existence of all rows specified by the user before doing anything else
-* Finish AddParamFile tool
-* Get MSGF+ Iterative to also work with Percolator
