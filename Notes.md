@@ -23,3 +23,11 @@ Now I need to modify tools so that they work with the parameter files stored in 
 * Tide Search -- done
 * Tide Index -- done
 * Maxquant -- done (already done!)
+
+August 8th:
+
+I'm done with the DB upgrade script (finally!). I ran the script for doing MSGF+ Percolator on Y3 and B22 with 1% and 2% NetMHC. Here's what else I need to do:
+
+* For all tools, verify the existence of all rows specified by the user before doing anything else
+* Finish AddParamFile tool
+* Get MSGF+ Iterative to also work with Percolator
