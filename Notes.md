@@ -2,6 +2,8 @@ I'm just storing notes that I take as I work on the project.
 
 August 8th:
 
+I'm changing the input to FilteredQValue.py, so that 'type' parameter is either ['assign-confidence', 'msgf', 'percolator'] rather than ['assign_confidence', 'MSGF', 'percolator']. I need to start standardizing things like this. I'll need to go and change any bash scripts that call FilteredQValue.py
+
 I'm done with the DB upgrade script (finally!). I ran the script for doing MSGF+ Percolator on Y3 and B22 with 1% and 2% NetMHC. Here's what else I need to do:
 
 * For all tools, verify the existence of all rows specified by the user before doing anything else
