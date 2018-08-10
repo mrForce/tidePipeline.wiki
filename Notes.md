@@ -10,7 +10,12 @@ Today, I'll focus on getting MSGF+ iterative search to work with Percolator. I n
 Some other things to do:
 
 * Make it so the iterative search procedure in MSGFPlusEngine.py can intelligently choose the row names so as to avoid duplicate row names
-* Make it so user can avoid printing out rows associated with an iterative search. 
+* Make it so user can avoid printing out rows associated with an iterative search:
+* MGF
+* Tide Searches
+* MSGF+ Searches
+* Percolator runs
+* Assign-Confidence runs
 
 Can we generic-ize the iterative search procedure? 
 
