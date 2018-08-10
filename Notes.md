@@ -16,6 +16,8 @@ Some other things to do:
 * Percolator runs
 * Assign-Confidence runs
 * MGF
+
+I'm going to have to add a column to the MGF, SearchBase, QValueBase and FilteredSearchResult called "part_of_iterative_search". I think that's the simplest way of addressing this issue. 
 Can we generic-ize the iterative search procedure? 
 
 August 8th:
