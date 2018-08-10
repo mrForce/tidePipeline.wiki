@@ -7,8 +7,12 @@ Today, I'll focus on getting MSGF+ iterative search to work with Percolator. I n
 * RunMSGFPlusIterativeSearch.py
 * MSGFPlusEngine.py
 
+Some other things to do:
 
-Idea: Can we generic-ize the iterative search procedure? 
+* Make it so the iterative search procedure in MSGFPlusEngine.py can intelligently choose the row names so as to avoid duplicate row names
+* 
+
+Can we generic-ize the iterative search procedure? 
 
 August 8th:
 
