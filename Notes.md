@@ -7,6 +7,8 @@ Today, I'll focus on getting MSGF+ iterative search to work with Percolator. I n
 * RunMSGFPlusIterativeSearch.py
 * MSGFPlusEngine.py
 
+Idea: Can we generic-ize the iterative search procedure? 
+
 August 8th:
 
 I'm changing the input to FilteredQValue.py, so that 'type' parameter is either ['assign-confidence', 'msgf', 'percolator'] rather than ['assign_confidence', 'MSGF', 'percolator']. I need to start standardizing things like this. I'll need to go and change any bash scripts that call FilteredQValue.py
