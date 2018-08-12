@@ -3,6 +3,7 @@ I'm just storing notes that I take as I work on the project.
 August 12th, 2018:
 I keep running into small bugs. I'm going to run pylint on Base.py, MSGFPlusEngine.py, Runners.py, PostProcessing.py, RunIterativeMSGFPlusSearch.py and ReportGeneration.py
 
+I should use pylint going forward for checking for dumb little errors.
 
 August 10th:
 
