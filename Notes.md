@@ -1,6 +1,10 @@
 I'm just storing notes that I take as I work on the project.
 
-August 9th:
+August 12th, 2018:
+I keep running into small bugs. I'm going to run pylint on Base.py, MSGFPlusEngine.py, Runners.py, PostProcessing.py, RunIterativeMSGFPlusSearch.py and ReportGeneration.py
+
+
+August 10th:
 
 Today, I'll focus on getting MSGF+ iterative search to work with Percolator. I need to modify:
 
