@@ -2,9 +2,9 @@ I'm just storing notes that I take as I work on the project.
 
 August 13th, 2018:
 
-I got this error: sqlalchemy.exc.InvalidRequestError: Object '<PercolatorParameterFile at 0x7f850dba7940>' is already attached to session '1' (this is '2')
+I got MSGF+ Percolator to work with iterative searches. I'm going to add a utility for removing MSGF+ searches. 
 
-I'm going to go through and eliminate all unecessary commit().
+
 
 August 12th, 2018:
 I keep running into small bugs. I'm going to run pylint on Base.py, MSGFPlusEngine.py, Runners.py, PostProcessing.py, RunIterativeMSGFPlusSearch.py and ReportGeneration.py
