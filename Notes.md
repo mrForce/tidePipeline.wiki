@@ -1,5 +1,8 @@
 I'm just storing notes that I take as I work on the project.
 
+August 14th, 2018:
+I need to finish the remove_files functions in DB.py. Then, I need an alembic upgrade script that will adjust the resultFilePath column in the MSGFPlusSearch table so that it doesn't contain the name of the project. Then, I need to change the way generates this column value. Then, I need to test the deletion.
+
 August 13th, 2018:
 
 I got MSGF+ Percolator to work with iterative searches. I'm going to add a utility for removing MSGF+ searches. 
