@@ -4,7 +4,6 @@ August 14th, 2018:
 * finish the remove_files functions in DB.py -- done at 11:25 AM
 * alembic upgrade script that will adjust the resultFilePath column in the MSGFPlusSearch table so that it doesn't contain the name of the project -- done at 11:57 AM
 * Fix generation of column value -- done at 11:57 AM
-* Finish RemoveIterativeMSGFPlusSearch.py script
 * Test deletion
 
 August 13th, 2018:
