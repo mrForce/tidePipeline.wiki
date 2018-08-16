@@ -1,5 +1,10 @@
 I'm just storing notes that I take as I work on the project.
 
+August 16th, 2018:
+* Alembic upgrade script to link MGF files created in iterative searches via MSGFPlusIterativeRunMGFAssociation and TideIterativeRunMGFAssociation
+* Change code so it automatically creates MGF link
+* Try deleting searches
+
 August 14th, 2018:
 * finish the remove_files functions in DB.py -- done at 11:25 AM
 * alembic upgrade script that will adjust the resultFilePath column in the MSGFPlusSearch table so that it doesn't contain the name of the project -- done at 11:57 AM
