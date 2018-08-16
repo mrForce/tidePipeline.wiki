@@ -1,7 +1,7 @@
 I'm just storing notes that I take as I work on the project.
 
 August 16th, 2018:
-* Alembic upgrade script to link MGF files created in iterative searches via MSGFPlusIterativeRunMGFAssociation and TideIterativeRunMGFAssociation
+* Alembic upgrade script: have it delete FilteredSearchResult (and Q-values -> search -> MGF) that have partOfIterative rows that don't have a linked iterative search. Link MGF files created in iterative searches via MSGFPlusIterativeRunMGFAssociation and TideIterativeRunMGFAssociation
 * Change code so it automatically creates MGF link
 * Try deleting searches
 
