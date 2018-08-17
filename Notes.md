@@ -1,7 +1,10 @@
 I'm just storing notes that I take as I work on the project.
 
+August 17th, 2018:
+I'm not done with the alembic upgrade script from yesterday, but I have a better idea. Let's have a "clean" utility that will delete FilteredSearchResult (and Q-values -> search -> MGF) that have partOfIterative rows that don't have a linked iterative search, that way we can use the ORM. 
+
 August 16th, 2018:
-* Alembic upgrade script: have it delete FilteredSearchResult (and Q-values -> search -> MGF) that have partOfIterative rows that don't have a linked iterative search. Link MGF files created in iterative searches via MSGFPlusIterativeRunMGFAssociation and TideIterativeRunMGFAssociation
+* Alembic upgrade script:  Link MGF files created in iterative searches via MSGFPlusIterativeRunMGFAssociation and TideIterativeRunMGFAssociation
 * Change code so it automatically creates MGF link
 * Try deleting searches
 
