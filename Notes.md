@@ -5,6 +5,9 @@ I'm not done with the alembic upgrade script from yesterday, but I have a better
 
 August 16th, 2018:
 * Alembic upgrade script:  Link MGF files created in iterative searches via MSGFPlusIterativeRunMGFAssociation and TideIterativeRunMGFAssociation
+
+FilteredSearchResult->QValueBase->SearchBase->MGF links with FilteredSearchResult->TideIterativeSearchRun or FilteredSearch->MSGFPlusIterativeRun search (FilteredSearchResult and TideIterativeSearchRun are linked via TideIterativeFilteredSearchAssociation; FilteredSearchResult and MSGFPlusIterativeSearchRun are linked via MSGFPlusIterativeSearchAssociation)
+
 * Change code so it automatically creates MGF link
 * Try deleting searches
 
