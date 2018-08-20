@@ -1,5 +1,8 @@
 I'm just storing notes that I take as I work on the project.
 
+August 20th, 2018:
+Finished alembic upgrade script. Two things left to do: Change existing code to work with the updated schema, and add the "clean" utility to clean up failed jobs (from when I was testing).
+
 August 17th, 2018:
 I'm not done with the alembic upgrade script from yesterday, but I have a better idea. Let's have a "clean" utility that will delete FilteredSearchResult (and Q-values -> search -> MGF) that have partOfIterative rows that don't have a linked iterative search, that way we can use the ORM. 
 
