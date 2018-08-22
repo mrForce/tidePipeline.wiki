@@ -1,5 +1,8 @@
 I'm just storing notes that I take as I work on the project.
 
+August 22, 2018:
+I'm going to add contaminants to the pipeline. There will be a ContaminantSet table in the database. When creating MSGF+ or Tide indices, we need to link to the ContaminantSet table(s). When exporting peptides, export two files: contaminants and non-contaminants
+
 August 20th, 2018:
 Finished alembic upgrade script. Two things left to do: Change existing code to work with the updated schema, and add the "clean" utility to clean up failed jobs (from when I was testing).
 
