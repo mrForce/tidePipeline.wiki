@@ -1,0 +1,7 @@
+One thing I would like to try out is using the NetMHC rank from a separate allele, on the same set of peptides, as a source of decoys. I'll start with MSGF+, since it's easy to provide your own decoys to it. Although not explicitly mentioned in the documentation, you can mark a sequence as a decoy in the FASTA file by appending "XXX_" after the ">" in the FASTA header, and then use "-tda 0" when building the MSGF+ index.
+
+First, we'll need a new construct in the database called a TargetNetMHCDecoySet. This will be linked to a TargetSet, and a bunch of NetMHC runs. We'll take the target sequences, and categorize them by length. We can conceptualize each NetMHC run as a list of pairs: (Sequence, rank), and each NetMHC run has a sequence length (via the link to a PeptideList) and an HLA attached to it.
+
+Then, we'll take the alternative NetMHC runs, and merge them. For each sequence, we'll either give it the best, worst, or random rank from the set of NetMHC ranks for that sequence (the mode will be an option for the user when constructing the TargetNetMHCDecoySet). 
+
+Then, we'll take the TargetSet, and divide it up by sequence length. We'll match them to the NetMHC runs by the sequence length. Then, it will construct a decoy set by removing shared sequences between NetMHC and the TargetSet, and using the top ranked n peptides for decoys. 
